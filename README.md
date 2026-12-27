@@ -4,7 +4,7 @@ A Windows app that tracks how long you play your games, shows your gaming habits
 
 ## Download
 
-**[Get the latest version](../../releases/latest)**: under *Assets*, click the file called `Game Tracker Setup`.
+**[Get the latest version](https://github.com/Zaza-Senpai/Game-Tracker/releases/latest)**: under *Assets*, click the file called `Game Tracker Setup`.
 
 For Windows 10 and 11. You don't need a GitHub account.
 
