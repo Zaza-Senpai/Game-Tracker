@@ -37,6 +37,6 @@ Your play time and spending are saved on your own PC, in `%APPDATA%\GameTracker`
 
 To uninstall, use the installed apps list in Windows. Your data is kept unless you choose to delete it.
 
-Default wallpaper: stockphotos420 / [Vecteezy](https://www.vecteezy.com).
+Default wallpapers: stockphotos420 and pattern4stock140481 / [Vecteezy](https://www.vecteezy.com).
 
 Copyright © 2026 Zaza
