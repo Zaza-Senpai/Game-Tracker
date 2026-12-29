@@ -18,15 +18,16 @@ To update, download the newest setup and run it. Your data stays.
 
 ## What it does
 
-- **Library:** finds installed games from Steam, Epic, GOG, Ubisoft Connect and Xbox. You can add other games yourself.
+- **Library:** finds installed games from Steam, Epic Games, the EA app, GOG, Ubisoft Connect, Xbox, Rockstar Games, Riot Games and Battle.net. It also looks for games without a launcher and lets you pick which ones to add. You can add other games yourself. Search by name, launcher or status.
 - **Play time:** counts while a game is running. *Played today* shows today's games and times.
+- **Game window:** click a game for its picture, size on disk, hours, cost, achievements, notes and sessions, and to start it. You can choose your own pictures for each game.
 - **Overview:** hours per day, when you play most, top games and streaks.
 - **Your year:** one page per year, which you can save as a picture.
 - **Rankings:** your most played games, your finished games and your own list of favorites.
 - **Wallet:** what you spend, and the price per hour for each game.
-- **Import:** bring in the data file you can ask Riot Games for (Valorant matches and payments, League of Legends payments), your Steam library with your own free Steam key, or a spreadsheet of purchases. You see a preview before anything is saved.
+- **Import:** bring in your own Riot Games data (Valorant matches and payments, League of Legends payments), your Steam library, or a spreadsheet of purchases. You see a preview before anything is saved.
 - **Wishlist:** a message when a game is on sale on Steam, or costs what you want to pay, and a reminder on release day.
-- **Steam achievements:** how many you have per game, and a message when you get a new one. This needs your Steam key too.
+- **Steam achievements:** how many you have per game, and a message when you get a new one. This needs your own free Steam key.
 
 Closing the window doesn't stop tracking. The app keeps running next to the clock; right-click its icon there to quit.
 
